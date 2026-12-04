@@ -155,7 +155,8 @@ export const legal = {
   contact: "2a1036eab9fc0b803ed8c73eeb4b8ace-23131907@contact.gandi.net",
   host: "ZAP-Hosting GmbH, Hafenweg 8, 48155 Münster, Allemagne, +49 251 149 811 80.",
   privacy: [
-    "Ce site ne dépose aucun cookie et ne mesure pas l'audience. Le serveur garde 14 jours des journaux techniques (adresse IP, heure, page demandée), pour sa sécurité.",
+    "Ce site ne dépose aucun cookie. Le serveur garde 14 jours des journaux techniques (adresse IP, heure, page demandée), pour sa sécurité.",
+    "Pour savoir ce qui est lu, le serveur compte chaque jour, à partir du journal des pages chargées (gardé 3 jours), les pages vues (leur adresse, sans paramètres), les visiteurs et les sites d'où ils viennent (leur nom seulement). Un visiteur n'est reconnu que le temps d'une journée, par une empreinte de son adresse IP et de son navigateur dont la clé est effacée chaque nuit : il ne reste que des totaux, sans adresse IP ni moyen de retrouver qui que ce soit. Les robots ne sont pas comptés.",
     "Les vidéos ne sont chargées depuis YouTube ou Vimeo que lorsque vous lancez leur lecture : ces services s'appliquent alors (YouTube en mode sans cookie, Vimeo sans suivi).",
   ],
   app: { label: "Mentions légales et confidentialité de l'app", url: "https://app.guillaumedamiens.com/privacy" },
